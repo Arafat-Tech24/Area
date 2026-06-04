@@ -16,6 +16,6 @@ public class Computing {
         
         int area = length * width ;
         
-        System.out.println("the area is " + area +" cm");
+        System.out.println("the area is " + area +" cm " + "that is the answers ");
     }
 }
